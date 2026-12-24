@@ -1,3 +1,7 @@
 [workspace]
 members = ["core", "py", "rs"]
 resolver = "2"
+
+# Backtraces keep file and line. For a debugger: CARGO_PROFILE_DEV_DEBUG=full
+[profile.dev]
+debug = "line-tables-only"
